@@ -863,5 +863,9 @@
       ],
       "conclusion": "L'analyse de recherche RIMAN sur LIFENING Deep Talk Plus confirme sa performance clinique robuste en matière de neutralité sensorielle et de stabilisation de la barrière sur le marché canadien. Avec un taux de satisfaction Top-2-Box de 74,9 % et des scores exceptionnels pour le parfum et la texture, le produit répond efficacement aux besoins physiologiques de la peau post-procédure. Cependant, le succès commercial est actuellement contraint par un NPS négatif (-11,5) découlant d'une faible notoriété de marque et d'une preuve clinique visible insuffisante. Les priorités stratégiques doivent passer de la simple distribution de produits à la construction d'autorité : déployer des guides de protocoles B2B détaillés, améliorer la transparence autour de la conformité de Santé Canada et exploiter la forte demande pour les bénéfices apaisants de l'oxyde de zinc. En comblant le fossé d'information et en renforçant la confiance parmi les segments aisés et professionnels, LIFENING peut convertir sa haute efficacité fonctionnelle en une croissance durable de sa part de marché dans le paysage compétitif de la dermo-cosmétique canadienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
